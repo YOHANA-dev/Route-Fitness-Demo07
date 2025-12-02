@@ -9,6 +9,7 @@ using GymSystemDAL.Repositories.Classes;
 using GymSystemDAL.Repositories.Interfaces;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+  
 
 namespace GymSystemPL
 {
